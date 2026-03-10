@@ -1,0 +1,19 @@
+{
+  "name": "leader-bot",
+  "version": "1.0.0",
+  "description": "Leader bug bot",
+  "main": "leader.js",
+  "scripts": {
+    "start": "node leader.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "axios": "^1.13.6",
+    "chalk": "^4.1.2",
+    "grammy": "^1.41.1",
+    "node": "^22.22.1",
+    "node.js": "^0.0.1-security",
+    "pino": "^10.3.1"
+  }
+}

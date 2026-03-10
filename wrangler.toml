@@ -1,0 +1,10 @@
+name = "leaderbugvip"
+main = "leader.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = [ "nodejs_compat" ]  # ✅ YEH ADD KARO
+
+[vars]
+BOT_TOKEN = "8724846165:AAF2VRKsfOKt4SpY-TMSO2VFNXPM2EIc-Lw"
+
+[assets]
+directory = "."
